@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Downloaded source/reference data
+cmlase_deglycation/data/*
+!cmlase_deglycation/data/.gitkeep
+
+# Generated analysis outputs
+cmlase_deglycation/results/*
+!cmlase_deglycation/results/.gitkeep
+cmlase_deglycation/REPORT.md
+cmlase_deglycation/CMLase_computational_companion.pdf
